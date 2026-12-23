@@ -1,0 +1,13 @@
+DOUBLE ROULETTE — 0 À 60
+
+Contenu :
+- index.html : le site complet, autonome.
+- Roulette de gauche : nombres pairs de 0 à 60 inclus (0, 2, 4, ..., 60).
+- Roulette de droite : tous les nombres de 0 à 60 inclus.
+
+Utilisation :
+1. Décompressez le fichier ZIP.
+2. Ouvrez index.html avec un navigateur (Chrome, Safari, Firefox, Edge...).
+3. Cliquez sur « Lancer la roulette » sous la roulette souhaitée.
+
+Aucune installation ni connexion Internet n'est nécessaire.
